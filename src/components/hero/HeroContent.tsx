@@ -30,8 +30,8 @@ export function HeroContent({
   label,
   title = "Помогаю справиться с тревогой, самокритикой и сложными чувствами в отношениях",
   description = "Разбираем ваши мысли, эмоции и реакции, чтобы постепенно менять привычные сценарии.",
-  ctaLabel = "Написать мне в Telegram",
-  ctaHref = telegramLinks.session,
+  ctaLabel = "Записаться бесплатно",
+  ctaHref = telegramLinks.intro,
   scheduleLabel,
   scheduleHref = scheduleUrl,
   className = ""
@@ -77,10 +77,7 @@ export function HeroContent({
             width={platform === "mobile" ? "fill" : "hug"}
             {...externalLinkProps}
           >
-            {scheduleLabel ??
-              (platform === "mobile"
-                ? "Мое расписание"
-                : "Смотреть расписание")}
+            {scheduleLabel ?? "Смотреть расписание"}
           </Button>
         </div>
       </div>

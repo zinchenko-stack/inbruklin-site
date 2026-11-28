@@ -68,8 +68,10 @@
 .button[data-size="s"] {
   padding: var(--button-padding-block, var(--padding-xs))
     var(--button-padding-inline, var(--padding-l));
-  font-size: var(--typography-size-s2);
-  line-height: var(--button-line-height, var(--typography-height-s2));
+  border-radius: 999px;
+  /* Чуть крупнее подписи s2 (14 → 16px) — кнопки читаются легче. */
+  font-size: calc(var(--typography-size-s2) + 2px);
+  line-height: var(--button-line-height, var(--typography-height-s1));
 }
 
 .button[data-size="m"] {
