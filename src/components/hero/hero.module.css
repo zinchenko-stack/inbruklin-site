@@ -121,20 +121,12 @@
   padding-top: var(--padding-2xs);
 }
 
+/* На телефоне кнопки друг под другом, во всю ширину. */
 .heroContent[data-platform="mobile"] .action {
   width: 100%;
+  flex-direction: column;
   align-items: stretch;
   gap: var(--padding-s);
-}
-
-/* На телефоне две кнопки в ряд: делят ширину поровну, подпись переносится
-   на две строки — в одну «Записаться бесплатно» и «Смотреть расписание» не влезают. */
-.heroContent[data-platform="mobile"] .action > * {
-  flex: 1 1 0;
-  min-width: 0;
-  white-space: normal;
-  text-align: center;
-  --button-padding-inline: var(--padding-m);
 }
 
 .cta {
@@ -174,9 +166,8 @@
   --button-padding-block: var(--padding-s);
   --button-padding-inline: var(--padding-3xl);
   --button-line-height: var(--typography-height-s1);
-  box-shadow:
-    0 1px 2px rgb(0 0 0 / 6%),
-    0 4px 14px rgb(0 0 0 / 8%);
+  /* Обводка без сдвига размеров: inset-тень вместо border. */
+  box-shadow: inset 0 0 0 1px var(--element-tertiary);
 }
 
 .heroContent[data-platform="mobile"] .schedule {
