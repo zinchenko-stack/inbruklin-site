@@ -48,7 +48,7 @@ export function EducationDocumentCard({
       <article className={`${styles.documentCard} ${className}`.trim()}>
         <div className={styles.documentHead}>
           <span className={styles.logoContainer}>
-            <img className={styles.educationLogo} src={logoSrc} alt="" />
+            <img loading="lazy" decoding="async" className={styles.educationLogo} src={logoSrc} alt="" />
           </span>
 
           <div className={styles.documentText}>
@@ -68,7 +68,7 @@ export function EducationDocumentCard({
           onClick={() => setPreviewOpen(true)}
           aria-label={`Увеличить документ: ${documentAlt}`}
         >
-          <img className={styles.documentImage} src={documentSrc} alt={documentAlt} />
+          <img loading="lazy" decoding="async" className={styles.documentImage} src={documentSrc} alt={documentAlt} />
         </button>
       </article>
 
@@ -88,7 +88,7 @@ export function EducationDocumentCard({
           >
             ×
           </button>
-          <img
+          <img loading="lazy" decoding="async"
             className={styles.previewImage}
             src={documentSrc}
             alt={documentAlt}

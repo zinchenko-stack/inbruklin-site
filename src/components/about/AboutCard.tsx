@@ -85,7 +85,7 @@ export function AboutCard({
       data-anchor-focus
     >
       <div className={styles.closedVisual}>
-        <img
+        <img loading="lazy" decoding="async"
           className={styles.closedPhoto}
           src="/about/about-closed.jpg"
           alt="Инна Коробейникова"
@@ -99,7 +99,7 @@ export function AboutCard({
               media="(max-width: 743px)"
               srcSet="/about/about-portrait-mobile.jpg"
             />
-            <img
+            <img loading="lazy" decoding="async"
               src="/about/about-portrait-desktop.jpg"
               alt="Инна Коробейникова"
             />

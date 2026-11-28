@@ -66,7 +66,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2023–2024",
       logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-counselling.png",
+      documentSrc: "/education/diploma-counselling.jpg",
       documentAlt:
         "Диплом о профессиональной переподготовке по программе Мастерство психологического консультирования"
     },
@@ -100,7 +100,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
         "Санкт-Петербургский гуманитарный университет профсоюзов",
       year: "2019–2023",
       logoSrc: "/education/logo-spbgup.png",
-      documentSrc: "/education/diploma-conflictology.png",
+      documentSrc: "/education/diploma-conflictology.jpg",
       documentAlt: "Диплом бакалавра по направлению Конфликтология"
     }
   ]),
@@ -112,7 +112,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Московский институт схема-терапии",
       year: "2026",
       logoSrc: "/education/logo-mist.png",
-      documentSrc: "/education/certificate-cptsd.png",
+      documentSrc: "/education/certificate-cptsd.jpg",
       documentOrientation: "portrait",
       documentAlt:
         "Сертификат ISST об участии в воркшопе по схема-терапии КПТСР и тяжёлой детской травмы"
@@ -124,7 +124,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Московский институт схема-терапии",
       year: "2026",
       logoSrc: "/education/logo-mist.png",
-      documentSrc: "/education/certificate-chronic-depression.png",
+      documentSrc: "/education/certificate-chronic-depression.jpg",
       documentOrientation: "portrait",
       documentAlt:
         "Сертификат ISST об участии в воркшопе по схема-терапии хронической депрессии"
@@ -136,7 +136,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2025",
       logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-schema.png",
+      documentSrc: "/education/diploma-schema.jpg",
       documentAlt: "Удостоверение о повышении квалификации по схема-терапии"
     },
     {
@@ -147,7 +147,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       year: "2026",
       logoSrc: "/education/logo-practica.png",
       logoFit: "contain",
-      documentSrc: "/education/certificate-rescripting.png",
+      documentSrc: "/education/certificate-rescripting.jpg",
       documentAlt: "Сертификат о прохождении практического тренинга"
     },
     {
@@ -158,7 +158,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       year: "2026",
       logoSrc: "/education/logo-practica.png",
       logoFit: "contain",
-      documentSrc: "/education/certificate-deliberate-practice.png",
+      documentSrc: "/education/certificate-deliberate-practice.jpg",
       documentAlt: "Сертификат о прохождении практического тренинга"
     },
     {
@@ -168,7 +168,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2024",
       logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-cbt.png",
+      documentSrc: "/education/diploma-cbt.jpg",
       documentAlt:
         "Удостоверение о повышении квалификации по когнитивно-поведенческой терапии"
     }
@@ -181,7 +181,7 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization: "Школа «Чистые когниции»",
       year: "2024",
       logoSrc: "/education/logo-clean-cognitions.png",
-      documentSrc: "/education/certificate-psychiatry.png",
+      documentSrc: "/education/certificate-psychiatry.jpg",
       documentAlt: "Сертификат о прохождении курса Психиатрия для психологов"
     },
     {

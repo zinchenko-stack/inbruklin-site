@@ -68,7 +68,7 @@ export function EducationDisclosureCard({
         header={
           <>
             <span className={styles.disclosureLogoContainer}>
-              <img
+              <img loading="lazy" decoding="async"
                 className={styles.disclosureLogo}
                 src={logoSrc}
                 alt=""
@@ -90,7 +90,7 @@ export function EducationDisclosureCard({
         }
       >
         {documentVariant === "no-diploma" ? (
-          <img
+          <img loading="lazy" decoding="async"
             className={`${styles.educationDiplomaImage} ${styles.educationDiplomaStatic}`.trim()}
             src={documentSrc}
             alt={documentAlt}
@@ -104,7 +104,7 @@ export function EducationDisclosureCard({
             onClick={() => setPreviewOpen(true)}
             aria-label={`Увеличить документ: ${documentAlt}`}
           >
-            <img
+            <img loading="lazy" decoding="async"
               className={styles.educationDiplomaImage}
               src={documentSrc}
               alt={documentAlt}
@@ -129,7 +129,7 @@ export function EducationDisclosureCard({
           >
             ×
           </button>
-          <img
+          <img loading="lazy" decoding="async"
             className={styles.previewImage}
             src={documentSrc}
             alt={documentAlt}
