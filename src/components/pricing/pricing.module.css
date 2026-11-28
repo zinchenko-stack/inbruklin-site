@@ -1,0 +1,99 @@
+.section {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background: var(--container-primary);
+}
+
+.section[data-platform="desktop"] {
+  min-height: 884px;
+  padding: var(--padding-3xl) 0 var(--padding-4xl);
+}
+
+.section[data-platform="tablet"] {
+  padding: var(--padding-3xl) var(--padding-l) var(--padding-4xl);
+}
+
+.section[data-platform="mobile"] {
+  min-height: 1010px;
+  padding: var(--padding-3xl) 0 var(--padding-4xl);
+}
+
+.content {
+  display: flex;
+  width: min(100%, 944px);
+  flex-direction: column;
+  align-items: center;
+  gap: var(--padding-3xl);
+  overflow: hidden;
+}
+
+.head {
+  --head-width: 100%;
+}
+
+.cards {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--padding-3xl);
+  padding-block: var(--padding-m);
+}
+
+.legal {
+  width: 520px;
+  max-width: 100%;
+  margin: 0;
+  color: var(--element-secondary);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-t3);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-t3);
+  letter-spacing: var(--tracking-compact);
+  text-align: center;
+}
+
+.legal a {
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  text-underline-position: from-font;
+  transition: color 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .legal a:hover {
+    color: var(--element-primary);
+  }
+}
+
+.legal a:focus-visible {
+  border-radius: var(--corner-xs);
+  outline: 2px solid var(--element-accent);
+  outline-offset: 2px;
+}
+
+.section[data-platform="tablet"] .cards {
+  gap: var(--padding-l);
+}
+
+.section[data-platform="mobile"] .content {
+  gap: var(--padding-l);
+}
+
+.section[data-platform="mobile"] .cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-m);
+  padding: var(--padding-2xs) var(--padding-m);
+}
+
+.section[data-platform="mobile"] .legal {
+  padding-inline: var(--padding-m);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .legal a {
+    transition: none;
+  }
+}

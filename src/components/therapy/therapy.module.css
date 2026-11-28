@@ -1,0 +1,77 @@
+.section {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background: var(--container-primary);
+}
+
+.section[data-platform="desktop"] {
+  gap: var(--padding-3xl);
+  padding: var(--padding-3xl) 0 var(--padding-4xl);
+}
+
+.section[data-platform="tablet"] {
+  gap: var(--padding-3xl);
+  padding: var(--padding-3xl) var(--padding-l) var(--padding-4xl);
+}
+
+.section[data-platform="mobile"] {
+  gap: var(--padding-2xs);
+  padding: var(--padding-3xl) var(--padding-m) var(--padding-4xl);
+}
+
+.section .head {
+  --head-width: min(100%, 800px);
+}
+
+.section[data-platform="tablet"] .head {
+  --head-padding-top: var(--padding-3xl);
+}
+
+.cardsContainer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.section[data-platform="desktop"] .cardsContainer {
+  padding: var(--padding-m) var(--padding-3xl);
+}
+
+.section[data-platform="tablet"] .cardsContainer {
+  padding: var(--padding-m) 0;
+}
+
+.section[data-platform="mobile"] .cardsContainer {
+  padding: var(--padding-2xl) 0;
+}
+
+.cards {
+  display: grid;
+  width: min(100%, 944px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--padding-3xl);
+  /* Все карточки одной высоты — по самой длинной, а не по своей строке.
+     На мобиле сетка отключается, и высота там своя у каждой карточки. */
+  grid-auto-rows: 1fr;
+}
+
+.cards > *,
+.cards article {
+  height: 100%;
+}
+
+.section[data-platform="mobile"] .cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-m);
+}
+
+.section[data-platform="mobile"] .cards > *,
+.section[data-platform="mobile"] .cards article {
+  height: auto;
+}
+

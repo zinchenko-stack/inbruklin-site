@@ -1,0 +1,362 @@
+.card {
+  width: 100%;
+  height: max-content;
+  box-sizing: border-box;
+  border: solid var(--container-tertiary);
+  border-radius: var(--corner-3xl);
+  background: var(--container-secondary);
+  color: var(--element-primary);
+}
+
+.numCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-3xl);
+  padding: var(--padding-3xl) var(--padding-l);
+  min-height: 304px;
+  border-width: 0;
+  background: var(--container-primary);
+}
+
+.number {
+  width: 100%;
+  color: var(--element-divider-accent);
+  font-family: var(--font-body);
+  font-size: 72px;
+  font-weight: var(--font-weight-regular);
+  line-height: normal;
+  letter-spacing: var(--tracking-body);
+}
+
+.numContent,
+.priceText {
+  display: flex;
+  flex-direction: column;
+}
+
+.numContent {
+  gap: var(--padding-m);
+}
+
+.title,
+.description {
+  margin: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--typography-size-h3);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-h3);
+  letter-spacing: var(--tracking-head);
+}
+
+.description {
+  color: var(--element-primary);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-t2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-t2);
+  letter-spacing: var(--tracking-body);
+}
+
+.priceCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-4xl);
+  min-height: 380px;
+  padding: var(--padding-3xl) var(--padding-2xl);
+  border-width: 0;
+  box-shadow: inset 0 0 0 1.5px var(--container-tertiary);
+}
+
+.priceHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-m);
+}
+
+.priceIcon {
+  --request-icon-size: 72px !important;
+}
+
+.priceText {
+  gap: var(--padding-xs);
+}
+
+.priceCard .title {
+  font-size: var(--typography-size-h3);
+  line-height: var(--typography-height-h3);
+}
+
+.priceFooter,
+.priceLine {
+  display: flex;
+  align-items: center;
+}
+
+.priceFooter {
+  justify-content: space-between;
+  gap: var(--padding-m);
+}
+
+.priceLine {
+  min-width: 0;
+  gap: var(--padding-4xs);
+  align-items: flex-end;
+  white-space: nowrap;
+}
+
+.price {
+  font-family: var(--font-body);
+  font-size: var(--typography-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: normal;
+  letter-spacing: var(--tracking-body);
+}
+
+.duration {
+  color: var(--element-secondary);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-t1);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-t1);
+  letter-spacing: var(--tracking-body);
+}
+
+.priceButton {
+  flex: 0 0 auto;
+}
+
+.numCard[data-platform="mobile"] {
+  gap: var(--padding-3xl);
+  min-height: 205px;
+  padding: var(--padding-xl) var(--padding-m) var(--padding-2xl);
+}
+
+.numCard[data-platform="mobile"] .number {
+  font-size: 56px;
+}
+
+.numCard[data-platform="mobile"] .numContent {
+  gap: var(--padding-2xs);
+}
+
+.numCard[data-variant="therapy"] {
+  min-height: 388px;
+  border-width: 0;
+  background: var(--container-secondary);
+  box-shadow: inset 0 0 0 1px var(--container-tertiary);
+}
+
+.numCard[data-platform="tablet"][data-variant="therapy"] {
+  min-height: 0;
+  gap: var(--padding-3xl);
+  padding: var(--padding-3xl) var(--padding-l);
+}
+
+.numCard[data-platform="mobile"][data-variant="therapy"] {
+  min-height: 0;
+}
+
+.priceCard[data-platform="mobile"] {
+  gap: var(--padding-3xl);
+  min-height: 315px;
+  padding: var(--padding-2xl) var(--padding-m);
+}
+
+.priceCard[data-platform="mobile"] .priceHead {
+  gap: var(--padding-l);
+}
+
+.priceCard[data-platform="mobile"] .priceIcon {
+  --request-icon-size: 60px !important;
+}
+
+.priceCard[data-platform="mobile"] .priceFooter {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--padding-2xl);
+}
+
+.priceCard[data-platform="mobile"] .priceButton {
+  --button-padding-block: var(--padding-s);
+  --button-padding-inline: var(--padding-xl);
+
+  width: 100%;
+}
+
+.priceCard[data-platform="mobile"] .priceLine {
+  align-items: center;
+}
+
+@media (max-width: 743px) {
+  .numCard[data-platform="auto"] {
+    gap: var(--padding-3xl);
+    min-height: 205px;
+    padding: var(--padding-xl) var(--padding-m) var(--padding-2xl);
+  }
+
+  .numCard[data-platform="auto"] .number {
+    font-size: 56px;
+  }
+
+  .numCard[data-platform="auto"] .numContent {
+    gap: var(--padding-2xs);
+  }
+
+  .priceCard[data-platform="auto"] {
+    gap: var(--padding-3xl);
+    min-height: 315px;
+    padding: var(--padding-2xl) var(--padding-m);
+  }
+
+  .priceCard[data-platform="auto"] .priceHead {
+    gap: var(--padding-l);
+  }
+
+  .priceCard[data-platform="auto"] .priceIcon {
+    --request-icon-size: 60px !important;
+  }
+
+  .priceCard[data-platform="auto"] .priceFooter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--padding-2xl);
+  }
+
+  .priceCard[data-platform="auto"] .priceButton {
+    --button-padding-block: var(--padding-s);
+    --button-padding-inline: var(--padding-xl);
+
+    width: 100%;
+  }
+
+  .priceCard[data-platform="auto"] .priceLine {
+    align-items: center;
+  }
+}
+
+.disclosureCard {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  padding: var(--padding-xs);
+  border-radius: var(--corner-2xl);
+  background: var(--container-primary);
+  color: var(--element-primary);
+}
+
+.disclosureHead {
+  display: flex;
+  width: 100%;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: var(--padding-s);
+  padding: var(--padding-xs);
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+[data-token-mode="mobile"] .disclosureCard {
+  padding: var(--padding-2xs);
+}
+
+[data-token-mode="mobile"] .disclosureHead {
+  padding: var(--padding-2xs);
+}
+
+.disclosureHead:focus-visible {
+  border-radius: calc(var(--corner-2xl) - var(--padding-xs));
+  outline: 2px solid var(--element-accent);
+  outline-offset: 2px;
+}
+
+.problemsTitle {
+  min-width: 0;
+  flex: 1 1 auto;
+  font-family: var(--font-body);
+  font-size: var(--typography-size-s1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--typography-height-s1);
+  letter-spacing: var(--tracking-body);
+}
+
+.disclosureCaret {
+  flex: 0 0 auto;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.disclosureReveal {
+  display: grid;
+  flex: 0 0 auto;
+  grid-template-rows: 0fr;
+  overflow: hidden;
+  visibility: hidden;
+  transition:
+    grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 280ms;
+}
+
+.disclosureCard[data-open="yes"] .disclosureReveal {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear;
+}
+
+.disclosureRevealInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.problemsList {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--padding-4xs);
+  padding: var(--padding-4xs) var(--padding-s);
+  list-style: none;
+  overflow: hidden;
+}
+
+.problemPoint {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: var(--padding-4xs);
+  padding-block: var(--padding-4xs);
+  color: var(--element-primary);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-t2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-t2);
+  letter-spacing: var(--tracking-body);
+}
+
+.problemPoint[data-width="fill"] {
+  width: 100%;
+}
+
+.problemPoint[data-tone="note"] {
+  padding-block: var(--padding-xs);
+  color: var(--element-secondary);
+}
+
+.problemMarker {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .disclosureCaret,
+  .disclosureReveal {
+    transition: none;
+  }
+}

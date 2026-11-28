@@ -1,0 +1,39 @@
+.reveal {
+  /* Параметры по умолчанию. Перебиваются через CSS-переменные на инлайн-стиле. */
+  --reveal-duration: 500ms;
+  --reveal-distance: 10px;
+  --reveal-delay: 0ms;
+  --reveal-easing: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Обёртка не должна влиять на ширину дочернего блока:
+     в flex/grid-контейнере растягивается на всю доступную ширину,
+     в обычном потоке ведёт себя как блок width: 100%. */
+  display: block;
+  width: 100%;
+  align-self: stretch;
+  opacity: 0;
+  transform: translateY(var(--reveal-distance));
+  transition:
+    opacity var(--reveal-duration) var(--reveal-easing) var(--reveal-delay),
+    transform var(--reveal-duration) var(--reveal-easing) var(--reveal-delay);
+  will-change: opacity, transform;
+}
+
+.reveal[data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.inline {
+  display: inline-block;
+  width: auto;
+  align-self: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

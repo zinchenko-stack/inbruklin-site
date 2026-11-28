@@ -1,0 +1,114 @@
+.navbar {
+  display: inline-flex;
+  width: max-content;
+  height: max-content;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--container-tertiary);
+  background: var(--container-primary);
+  color: var(--element-primary);
+}
+
+.navbar[data-platform="desktop"],
+.navbar[data-platform="tablet"] {
+  width: var(--navbar-width, max-content);
+  height: 60px;
+  justify-content: center;
+  gap: var(--padding-m);
+  padding: var(--padding-3xs) var(--padding-2xs) var(--padding-3xs)
+    var(--padding-5xs);
+  border-radius: var(--corner-3xl);
+  box-shadow: 0 0 20px rgb(0 0 0 / 5%);
+}
+
+.navbar[data-platform="mobile"] {
+  width: 296.5833px;
+  height: 58px;
+  justify-content: space-between;
+  padding: var(--padding-3xs) var(--padding-2xs) var(--padding-3xs)
+    var(--padding-5xs);
+  border-radius: var(--corner-3xl);
+}
+
+.navbar[data-width="fill"] {
+  width: 100%;
+}
+
+.logoLink {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  color: inherit;
+}
+
+.navbar[data-platform="desktop"] .logoLink,
+.navbar[data-platform="tablet"] .logoLink {
+  height: 48px;
+  padding-left: 22px;
+}
+
+.navbar[data-platform="mobile"] .logoLink {
+  padding: var(--padding-xs) 0 var(--padding-xs) var(--padding-m);
+}
+
+.links {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-2xs) var(--padding-xs);
+  border-radius: var(--corner-circle);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: var(--font-weight-regular);
+  line-height: 20px;
+  letter-spacing: var(--tracking-body);
+  white-space: nowrap;
+  transform: scale(1);
+  transform-origin: center;
+  transition:
+    opacity 160ms ease,
+    transform 120ms ease;
+}
+
+.cta {
+  flex: 0 0 auto;
+}
+
+.navbar[data-platform="mobile"] .cta {
+  --button-padding-block: var(--padding-s);
+  --button-padding-inline: var(--padding-xl);
+}
+
+.logoLink:focus-visible,
+.link:focus-visible {
+  outline: 2px solid var(--element-accent);
+  outline-offset: -2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    opacity: 0.65;
+  }
+}
+
+.link:active {
+  opacity: 0.75;
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link {
+    transition: none;
+  }
+
+  .link:active {
+    transform: none;
+  }
+}

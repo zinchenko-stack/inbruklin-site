@@ -1,0 +1,428 @@
+@font-face {
+  font-family: "Onest";
+  src: url("../app/fonts/Onest-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Libertinus Sans";
+  src: url("../app/fonts/LibertinusSans-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Libertinus Sans";
+  src: url("../app/fonts/LibertinusSans-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Libertinus Sans";
+  src: url("../app/fonts/LibertinusSans-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* Color / element */
+  --element-primary: #101010;
+  --element-secondary: #54585c;
+  --element-tertiary: #abafb2;
+  --element-inverse: #ffffff;
+  --element-accent: #2d5943;
+  --element-divider-primary: rgba(24, 24, 24, 0.15);
+  --element-divider-accent: rgba(45, 89, 67, 0.4);
+  --element-divider-inverse: rgba(255, 255, 255, 0.2);
+
+  /* Color / container */
+  --container-primary: #ffffff;
+  --container-secondary: #f6f5f4;
+  --container-tertiary: #f0efed;
+  --container-inverse: #181818;
+  --container-accent: #142a20;
+  --container-accent-opacity: rgba(146, 214, 169, 0.15);
+  --container-opacity: rgba(255, 255, 255, 0.1);
+
+  /* Paint styles */
+  --paint-gradient-blue-stop-0: #101414;
+  --paint-gradient-blue-stop-1: #2f4543;
+  --paint-gradient-blue-light-stop-0: #143033;
+  --paint-gradient-blue-light-stop-1: #4d7e80;
+
+  /* Font families */
+  --font-display: "Libertinus Sans", serif;
+  --font-body: "Onest", sans-serif;
+  --font-logo: "Allura", cursive;
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  /* Letter spacing */
+  --tracking-head: -0.04em;
+  --tracking-body: -0.02em;
+  --tracking-compact: -0.01em;
+
+  /* Reference frame widths from Figma */
+  --frame-width-desktop: 1440px;
+  --frame-width-tablet: 744px;
+  --frame-width-mobile: 390px;
+
+  /* Desktop is the default Figma variable mode. */
+  --padding-zero: 0px;
+  --padding-5xs: 2px;
+  --padding-4xs: 4px;
+  --padding-3xs: 6px;
+  --padding-2xs: 8px;
+  --padding-xs: 12px;
+  --padding-s: 16px;
+  --padding-m: 20px;
+  --padding-l: 24px;
+  --padding-xl: 28px;
+  --padding-2xl: 32px;
+  --padding-3xl: 40px;
+  --padding-4xl: 80px;
+
+  --corner-zero: 0px;
+  --corner-xs: 4px;
+  --corner-s: 8px;
+  --corner-m: 12px;
+  --corner-l: 16px;
+  --corner-xl: 20px;
+  --corner-2xl: 24px;
+  --corner-3xl: 40px;
+  --corner-4xl: 100px;
+  --corner-5xl: 160px;
+  --corner-circle: 1000px;
+
+  --typography-size-h1: 56px;
+  --typography-size-h2: 44px;
+  --typography-size-h3: 28px;
+  --typography-size-h4: 20px;
+  --typography-size-s1: 17px;
+  --typography-size-s2: 14px;
+  --typography-size-s3: 13px;
+  --typography-size-t1: 18px;
+  --typography-size-t2: 16px;
+  --typography-size-t3: 14px;
+
+  --typography-height-h1: 60px;
+  --typography-height-h2: 52px;
+  --typography-height-h3: 40px;
+  --typography-height-h4: 28px;
+  --typography-height-s1: 24px;
+  --typography-height-s2: 20px;
+  --typography-height-s3: 16px;
+  --typography-height-t1: 32px;
+  --typography-height-t2: 28px;
+  --typography-height-t3: 20px;
+}
+
+[data-token-mode="desktop"] {
+  --padding-zero: 0px;
+  --padding-5xs: 2px;
+  --padding-4xs: 4px;
+  --padding-3xs: 6px;
+  --padding-2xs: 8px;
+  --padding-xs: 12px;
+  --padding-s: 16px;
+  --padding-m: 20px;
+  --padding-l: 24px;
+  --padding-xl: 28px;
+  --padding-2xl: 32px;
+  --padding-3xl: 40px;
+  --padding-4xl: 80px;
+
+  --corner-zero: 0px;
+  --corner-xs: 4px;
+  --corner-s: 8px;
+  --corner-m: 12px;
+  --corner-l: 16px;
+  --corner-xl: 20px;
+  --corner-2xl: 24px;
+  --corner-3xl: 40px;
+  --corner-4xl: 100px;
+  --corner-5xl: 160px;
+  --corner-circle: 1000px;
+
+  --typography-size-h1: 56px;
+  --typography-size-h2: 44px;
+  --typography-size-h3: 28px;
+  --typography-size-h4: 20px;
+  --typography-size-s1: 17px;
+  --typography-size-s2: 14px;
+  --typography-size-s3: 13px;
+  --typography-size-t1: 18px;
+  --typography-size-t2: 16px;
+  --typography-size-t3: 14px;
+
+  --typography-height-h1: 60px;
+  --typography-height-h2: 52px;
+  --typography-height-h3: 40px;
+  --typography-height-h4: 28px;
+  --typography-height-s1: 24px;
+  --typography-height-s2: 20px;
+  --typography-height-s3: 16px;
+  --typography-height-t1: 32px;
+  --typography-height-t2: 28px;
+  --typography-height-t3: 20px;
+}
+
+[data-token-mode="tablet"] {
+  --padding-xs: 10px;
+  --padding-s: 14px;
+  --padding-m: 18px;
+  --padding-l: 20px;
+  --padding-xl: 24px;
+  --padding-2xl: 28px;
+  --padding-3xl: 32px;
+  --padding-4xl: 64px;
+
+  --corner-xl: 18px;
+  --corner-2xl: 20px;
+  --corner-3xl: 32px;
+  --corner-4xl: 40px;
+  --corner-5xl: 80px;
+
+  --typography-size-h1: 48px;
+  --typography-size-h2: 40px;
+  --typography-size-h3: 26px;
+  --typography-size-s1: 17px;
+  --typography-size-s3: 12px;
+  --typography-size-t1: 17px;
+  --typography-size-t2: 15px;
+  --typography-size-t3: 13px;
+
+  --typography-height-h1: 44px;
+  --typography-height-h2: 44px;
+  --typography-height-h3: 36px;
+  --typography-height-h4: 24px;
+  --typography-height-s1: 22px;
+  --typography-height-s2: 18px;
+  --typography-height-t1: 28px;
+  --typography-height-t2: 26px;
+  --typography-height-t3: 18px;
+}
+
+[data-token-mode="mobile"] {
+  --padding-xs: 10px;
+  --padding-s: 12px;
+  --padding-m: 16px;
+  --padding-l: 18px;
+  --padding-xl: 20px;
+  --padding-2xl: 24px;
+  --padding-3xl: 28px;
+  --padding-4xl: 56px;
+
+  --corner-xl: 18px;
+  --corner-2xl: 20px;
+  --corner-3xl: 24px;
+  --corner-4xl: 36px;
+  --corner-5xl: 60px;
+
+  --typography-size-h1: 32px;
+  --typography-size-h2: 28px;
+  --typography-size-h3: 22px;
+  --typography-size-h4: 17px;
+  --typography-size-s1: 16px;
+  --typography-size-s3: 12px;
+  --typography-size-t1: 17px;
+  --typography-size-t2: 15px;
+  --typography-size-t3: 13px;
+
+  --typography-height-h1: 36px;
+  --typography-height-h2: 32px;
+  --typography-height-h3: 28px;
+  --typography-height-h4: 24px;
+  --typography-height-s1: 22px;
+  --typography-height-s2: 18px;
+  --typography-height-t1: 26px;
+  --typography-height-t2: 26px;
+  --typography-height-t3: 18px;
+}
+
+@media (min-width: 744px) and (max-width: 1199px) {
+  :root:not([data-token-mode]) {
+    --padding-xs: 10px;
+    --padding-s: 14px;
+    --padding-m: 18px;
+    --padding-l: 20px;
+    --padding-xl: 24px;
+    --padding-2xl: 28px;
+    --padding-3xl: 32px;
+    --padding-4xl: 64px;
+
+    --corner-xl: 18px;
+    --corner-2xl: 20px;
+    --corner-3xl: 32px;
+    --corner-4xl: 40px;
+    --corner-5xl: 80px;
+
+    --typography-size-h1: 48px;
+    --typography-size-h2: 40px;
+    --typography-size-h3: 26px;
+    --typography-size-s1: 17px;
+    --typography-size-s3: 12px;
+    --typography-size-t1: 17px;
+    --typography-size-t2: 15px;
+    --typography-size-t3: 13px;
+
+    --typography-height-h1: 44px;
+    --typography-height-h2: 44px;
+    --typography-height-h3: 36px;
+    --typography-height-h4: 24px;
+    --typography-height-s1: 22px;
+    --typography-height-s2: 18px;
+    --typography-height-t1: 28px;
+    --typography-height-t2: 26px;
+    --typography-height-t3: 18px;
+  }
+}
+
+@media (max-width: 743px) {
+  :root:not([data-token-mode]) {
+    --padding-xs: 10px;
+    --padding-s: 12px;
+    --padding-m: 16px;
+    --padding-l: 18px;
+    --padding-xl: 20px;
+    --padding-2xl: 24px;
+    --padding-3xl: 28px;
+    --padding-4xl: 56px;
+
+    --corner-xl: 18px;
+    --corner-2xl: 20px;
+    --corner-3xl: 24px;
+    --corner-4xl: 36px;
+    --corner-5xl: 60px;
+
+    --typography-size-h1: 32px;
+    --typography-size-h2: 28px;
+    --typography-size-h3: 22px;
+    --typography-size-h4: 17px;
+    --typography-size-s1: 16px;
+    --typography-size-s3: 12px;
+    --typography-size-t1: 17px;
+    --typography-size-t2: 15px;
+    --typography-size-t3: 13px;
+
+    --typography-height-h1: 36px;
+    --typography-height-h2: 32px;
+    --typography-height-h3: 28px;
+    --typography-height-h4: 24px;
+    --typography-height-s1: 22px;
+    --typography-height-s2: 18px;
+    --typography-height-t1: 26px;
+    --typography-height-t2: 26px;
+    --typography-height-t3: 18px;
+  }
+}
+
+.type-head-h1,
+.type-head-h2,
+.type-head-h3 {
+  margin: 0;
+  color: var(--element-primary);
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-regular);
+  letter-spacing: var(--tracking-head);
+}
+
+.type-head-h1 {
+  font-size: var(--typography-size-h1);
+  line-height: var(--typography-height-h1);
+}
+
+.type-head-h2 {
+  font-size: var(--typography-size-h2);
+  line-height: var(--typography-height-h2);
+}
+
+.type-head-h3 {
+  font-size: var(--typography-size-h3);
+  line-height: var(--typography-height-h3);
+}
+
+.type-head-h4,
+.type-subhead-s1,
+.type-subhead-s2,
+.type-subhead-s3 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+}
+
+.type-head-h4 {
+  font-size: var(--typography-size-h4);
+  line-height: var(--typography-height-h4);
+  letter-spacing: var(--tracking-body);
+}
+
+.type-subhead-s1 {
+  font-size: var(--typography-size-s1);
+  line-height: var(--typography-height-s1);
+  letter-spacing: var(--tracking-body);
+}
+
+.type-subhead-s2 {
+  font-size: var(--typography-size-s2);
+  line-height: var(--typography-height-s2);
+  letter-spacing: var(--tracking-body);
+}
+
+.type-subhead-s3 {
+  font-size: var(--typography-size-s3);
+  line-height: var(--typography-height-s3);
+  letter-spacing: var(--tracking-compact);
+}
+
+.type-text-t1,
+.type-text-t2,
+.type-text-t3 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+}
+
+.type-text-t1 {
+  font-size: var(--typography-size-t1);
+  line-height: var(--typography-height-t1);
+  letter-spacing: var(--tracking-body);
+}
+
+.type-text-t2 {
+  font-size: var(--typography-size-t2);
+  line-height: var(--typography-height-t2);
+  letter-spacing: var(--tracking-body);
+}
+
+.type-text-t3 {
+  font-size: var(--typography-size-t3);
+  line-height: var(--typography-height-t3);
+  letter-spacing: var(--tracking-compact);
+}
+
+.type-logo {
+  margin: 0;
+  font-family: var(--font-logo);
+  font-size: 24px;
+  font-weight: var(--font-weight-regular);
+  line-height: normal;
+  letter-spacing: var(--tracking-body);
+}
+
+.type-h5 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 32px;
+  font-weight: var(--font-weight-medium);
+  line-height: normal;
+  letter-spacing: var(--tracking-body);
+}

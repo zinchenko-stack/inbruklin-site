@@ -1,0 +1,28 @@
+.tag {
+  display: inline-flex;
+  width: max-content;
+  height: max-content;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xs) var(--padding-xs);
+  border-radius: var(--corner-circle);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-s2);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--typography-height-s2);
+  letter-spacing: var(--tracking-body);
+  white-space: nowrap;
+}
+
+.tag[data-color="default"] {
+  gap: var(--padding-zero);
+  background: var(--container-opacity);
+  color: var(--element-inverse);
+}
+
+.tag[data-color="accent"] {
+  gap: var(--padding-3xs);
+  background: var(--container-accent-opacity);
+  color: var(--element-accent);
+}

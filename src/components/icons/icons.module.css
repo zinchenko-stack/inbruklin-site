@@ -1,0 +1,238 @@
+.requestIcon {
+  position: relative;
+  width: var(--request-icon-size);
+  height: var(--request-icon-size);
+  flex: 0 0 var(--request-icon-size);
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.requestIconLayer {
+  position: absolute;
+  display: block;
+}
+
+.requestIconVector {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--element-accent);
+  mask-image: var(--icon-mask);
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+  -webkit-mask-image: var(--icon-mask);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+}
+
+.anxiety {
+  inset: 11.41% 13.55% 11.68% 13.33%;
+}
+
+.selfCriticism {
+  inset: 4.13% 27.11% 7.87% 26.17%;
+}
+
+.burnout {
+  inset: 7.15% 23.41% 7.54% 25.02%;
+}
+
+.relationships {
+  inset: 23.59% 3.1% 22.6% 1.13%;
+}
+
+.separationLeft {
+  inset: 36.76% 60.54% 32.04% 8.27%;
+}
+
+.separationRight {
+  inset: 32.38% 7.84% 36.5% 61.04%;
+}
+
+.separationCenter {
+  inset: 7.79% 43.24% 7.54% 43.36%;
+}
+
+.crisisMain {
+  inset: 16.55% 11.89% 16.56% 11.98%;
+}
+
+.crisisDetailOne {
+  inset: 17.45% 11.89% 80.63% 86.74%;
+}
+
+.crisisDetailTwo {
+  inset: 24.3% 63.63% 73.71% 33.24%;
+}
+
+.crisisDetailThree {
+  inset: 33.93% 59% 64.51% 39.51%;
+}
+
+.anotherSpecialistMain {
+  inset: 11.75% 11.85% 11.23% 11.13%;
+}
+
+.anotherSpecialistDetail {
+  inset: 26.58% 27.49% 26.11% 26.84%;
+}
+
+.flower {
+  inset: 3.12% 2.67% 4.55% 3.85%;
+  width: 93.48%;
+  height: 92.33%;
+  transform: rotate(180deg);
+}
+
+.meeting {
+  inset: 19.77% 0.79% 20.02% 0.79%;
+}
+
+.hourSession {
+  inset: 10.1% 10.45% 10.11% 10.51%;
+}
+
+.divider {
+  position: relative;
+  display: inline-flex;
+  width: max-content;
+  height: max-content;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--padding-zero);
+  padding-block: var(--padding-xs);
+  color: var(--element-divider-accent);
+}
+
+.divider[data-color="inverse"] {
+  color: var(--element-divider-inverse);
+}
+
+.dividerLine {
+  display: block;
+  width: 78px;
+  height: 8px;
+  overflow: visible;
+}
+
+.heartIcon {
+  display: block;
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+}
+
+.heartIcon img,
+.heartSvg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.heartSvg {
+  color: currentColor;
+  overflow: visible;
+}
+
+/* Эффект «рисования» рукотворного сердца:
+   В маске лежит тот же path, обведённый толстым stroke'ом. pathLength=1
+   нормализует длину к 1, поэтому dasharray:1 / dashoffset:1 даёт спрятанную
+   линию. Переход dashoffset → 0 рисует stroke вдоль path, и filled-фон под
+   маской открывается «вдоль линии» — как будто перо ведёт по контуру. */
+.heartSvg[data-draw="true"] .heartMaskPath {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset
+    var(--heart-draw-duration, 1400ms)
+    cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.heartSvg[data-draw="true"][data-drawn="true"] .heartMaskPath {
+  stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heartSvg[data-draw="true"] .heartMaskPath {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+}
+
+.pulseCircle {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  border-radius: var(--corner-circle);
+  background: var(--element-divider-accent);
+}
+
+.pulseCircle::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: var(--corner-circle);
+  background: var(--element-accent);
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.caretIcon {
+  position: relative;
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.caretIcon::before,
+.caretIcon::after {
+  position: absolute;
+  top: 10.7375px;
+  width: 8.1px;
+  height: 2.025px;
+  border-radius: var(--corner-circle);
+  background: var(--element-secondary);
+  content: "";
+}
+
+.caretIcon::before {
+  left: 4.95px;
+  transform: rotate(45deg);
+}
+
+.caretIcon::after {
+  right: 4.95px;
+  transform: rotate(-45deg);
+}
+
+.caretIcon[data-direction="up"] {
+  transform: rotate(180deg);
+}
+
+.logo {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.logo[data-platform="desktop"],
+.logo[data-platform="tablet"] {
+  width: 106px;
+  height: 28px;
+}
+
+.logo[data-platform="mobile"] {
+  width: 98.5833px;
+  height: 26px;
+}
+
+.logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

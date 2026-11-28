@@ -1,0 +1,76 @@
+.section {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background: var(--container-secondary);
+}
+
+.section[data-platform="desktop"] {
+  min-height: 1024px;
+  padding: var(--padding-3xl) 0 var(--padding-4xl);
+}
+
+.section[data-platform="tablet"] {
+  padding: var(--padding-3xl) var(--padding-l) var(--padding-4xl);
+}
+
+.section[data-platform="mobile"] {
+  min-height: 854px;
+  padding: 0 var(--padding-m) var(--padding-4xl);
+}
+
+.content {
+  display: flex;
+  width: min(100%, 944px);
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.section[data-platform="desktop"] .content {
+  gap: var(--padding-3xl);
+}
+
+.section[data-platform="tablet"] .content {
+  gap: var(--padding-3xl);
+}
+
+.section[data-platform="mobile"] .content {
+  gap: var(--padding-xs);
+}
+
+.section .head {
+  --head-width: 100%;
+}
+
+.section[data-platform="tablet"] .head {
+  --head-padding-top: var(--padding-3xl);
+}
+
+.list {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.section[data-platform="desktop"] .list {
+  gap: var(--padding-xs);
+  padding: var(--padding-m) 0;
+}
+
+.section[data-platform="tablet"] .list {
+  gap: var(--padding-xs);
+  padding: var(--padding-m) 0;
+}
+
+.section[data-platform="mobile"] .list {
+  gap: var(--padding-xs);
+  padding: var(--padding-m) 0;
+}
+
+.divider {
+  flex: 0 0 auto;
+  align-self: center;
+}

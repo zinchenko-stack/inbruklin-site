@@ -1,0 +1,181 @@
+.page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--container-secondary);
+}
+
+.home {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+}
+
+.navDesktop,
+.navTablet,
+.navMobile,
+.heroDesktop,
+.heroTablet,
+.heroMobile,
+.aboutDesktop,
+.aboutTablet,
+.aboutMobile,
+.problemsDesktop,
+.problemsTablet,
+.problemsMobile,
+.therapyDesktop,
+.therapyTablet,
+.therapyMobile,
+.educationDesktop,
+.educationTablet,
+.educationMobile,
+.pricingDesktop,
+.pricingTablet,
+.pricingMobile,
+.ctaDesktop,
+.ctaTablet,
+.ctaMobile {
+  display: none;
+}
+
+.ctaDesktop,
+.ctaTablet,
+.ctaMobile {
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 1200px) {
+  .home {
+    min-height: 732px;
+    padding-top: calc(var(--padding-4xl) + var(--padding-m));
+  }
+
+  .navDesktop {
+    position: fixed;
+    top: 28px;
+    left: 50%;
+    z-index: 100;
+    display: flex;
+    transform: translateX(-50%);
+  }
+
+  .heroDesktop {
+    display: flex;
+  }
+
+  .aboutDesktop {
+    display: block;
+  }
+
+  .problemsDesktop {
+    display: block;
+  }
+
+  .therapyDesktop {
+    display: block;
+  }
+
+  .educationDesktop,
+  .pricingDesktop {
+    display: block;
+  }
+
+  .ctaDesktop {
+    display: flex;
+  }
+}
+
+@media (min-width: 744px) and (max-width: 1199px) {
+  .home {
+    min-height: auto;
+    padding: var(--padding-l);
+    padding-top: var(--padding-4xl);
+  }
+
+  .navTablet {
+    position: fixed;
+    top: var(--padding-l);
+    left: 50%;
+    z-index: 100;
+    display: flex;
+    max-width: calc(100% - (2 * var(--padding-l)));
+    transform: translateX(-50%);
+  }
+
+  .navTablet > nav {
+    max-width: 100%;
+  }
+
+  .heroTablet {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .aboutTablet {
+    display: block;
+  }
+
+  .problemsTablet {
+    display: block;
+  }
+
+  .therapyTablet {
+    display: block;
+  }
+
+  .educationTablet,
+  .pricingTablet {
+    display: block;
+  }
+
+  .ctaTablet {
+    display: flex;
+  }
+}
+
+@media (max-width: 743px) {
+  .home {
+    min-height: auto;
+    align-items: stretch;
+    padding-top: 74px;
+  }
+
+  .navMobile {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    padding: var(--padding-m) var(--padding-m) 0;
+  }
+
+  .heroMobile {
+    display: flex;
+  }
+
+  .aboutMobile {
+    display: block;
+  }
+
+  .problemsMobile {
+    display: block;
+  }
+
+  .therapyMobile {
+    display: block;
+  }
+
+  .educationMobile,
+  .pricingMobile {
+    display: block;
+  }
+
+  .ctaMobile {
+    display: flex;
+  }
+}

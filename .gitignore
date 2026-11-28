@@ -1,0 +1,14 @@
+.next
+node_modules
+.vercel
+dist
+.astro
+.env.local
+.env*.local
+.env*
+
+# Local Netlify folder
+.netlify
+
+# Сборка статики
+out

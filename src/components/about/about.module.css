@@ -1,0 +1,363 @@
+.container {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--container-secondary);
+}
+
+.container[data-platform="desktop"] {
+  padding: var(--padding-3xl) 0;
+}
+
+.container[data-platform="tablet"] {
+  padding: var(--padding-3xl) var(--padding-l);
+}
+
+.container[data-platform="mobile"] {
+  padding: var(--padding-3xl) 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  width: min(100%, 944px);
+  flex: 0 0 auto;
+  overflow: hidden;
+  height: 424.8px;
+  border-radius: var(--corner-5xl);
+  background: var(--container-accent);
+  color: var(--element-inverse);
+  transition:
+    width 1400ms cubic-bezier(0.4, 0, 0.2, 1),
+    height 1400ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-radius 1400ms cubic-bezier(0.4, 0, 0.2, 1);
+  animation: about-card-enter 1300ms cubic-bezier(0.22, 1, 0.36, 1) 240ms
+    both;
+  will-change: width, height, border-radius, transform, opacity;
+}
+
+.container[data-platform="desktop"] .card {
+  width: min(100%, 944px);
+}
+
+.card[data-state="open"] {
+  width: min(100%, 1280px);
+  height: 800px;
+  border-radius: var(--corner-4xl);
+}
+
+/* Высота из макета — минимум: у нижней границы десктопа (~1200px) текст
+   выше пропорциональной высоты, и карточка растёт, а не обрезает его. */
+.container[data-platform="desktop"] .card[data-state="open"] {
+  width: min(calc(100vw - (2 * var(--padding-3xl))), 1280px);
+  height: auto;
+  min-height: min(800px, calc((100vw - (2 * var(--padding-3xl))) * 0.625));
+}
+
+.closedVisual {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 2;
+  width: 100%;
+  height: 424.8px;
+  opacity: 1;
+  transform: translateX(-50%);
+  transition: opacity 720ms cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity;
+}
+
+.container[data-platform="desktop"] .closedVisual {
+  width: 944px;
+}
+
+.closedPhoto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  pointer-events: none;
+}
+
+.card[data-state="open"] .closedVisual {
+  opacity: 0;
+  transition-delay: 160ms;
+}
+
+.openContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: stretch;
+}
+
+.copy {
+  display: flex;
+  order: 1;
+  width: calc(100% - 540px);
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--padding-3xl);
+  padding: var(--padding-4xl);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--padding-2xs);
+}
+
+.tags span {
+  padding: var(--padding-3xs) var(--padding-xs);
+  border-radius: var(--corner-circle);
+  background: var(--container-opacity);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-s2);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--typography-height-s2);
+  letter-spacing: var(--tracking-body);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--typography-size-h2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--typography-height-h2);
+  letter-spacing: var(--tracking-head);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: var(--padding-3xl);
+  padding-block: var(--padding-xs);
+  font-family: var(--font-body);
+  font-size: var(--typography-size-t1);
+  line-height: var(--typography-height-t1);
+  letter-spacing: var(--tracking-body);
+}
+
+.text p {
+  margin: 0;
+}
+
+/* Абзацы стоят ближе друг к другу, чем к заголовку: 16 против 40. */
+.paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding-s);
+}
+
+.portrait {
+  display: flex;
+  width: 540px;
+  flex: 0 0 540px;
+  order: 2;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-3xl) var(--padding-4xl) var(--padding-3xl)
+    var(--padding-3xl);
+  transform: translateY(20px);
+}
+
+.portrait picture {
+  display: block;
+  width: 408px;
+  height: 534px;
+}
+
+.portrait img,
+.portrait picture {
+  border-radius: var(--corner-3xl);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.copy > *,
+.portrait {
+  opacity: 0;
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 850ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.copy > * {
+  transform: translateY(20px);
+}
+
+.card[data-state="open"] .copy > *,
+.card[data-state="open"] .portrait {
+  opacity: 1;
+}
+
+.card[data-state="open"] .copy > * {
+  transform: translateY(0);
+}
+
+.card[data-state="open"] .tags {
+  transition-delay: 390ms;
+}
+
+.card[data-state="open"] .text {
+  transition-delay: 470ms;
+}
+
+.card[data-state="open"] .portrait {
+  transform: translateY(0);
+  transition-delay: 470ms;
+}
+
+/* 680px — минимум из макета; на узких планшетах текст выше, и карточка
+   растёт по контенту, а не обрезает его. */
+.container[data-platform="tablet"] .card[data-state="open"] {
+  width: 100%;
+  height: auto;
+  min-height: 680px;
+}
+
+.container[data-platform="tablet"] .copy {
+  width: 62%;
+  gap: var(--padding-2xl);
+  padding: var(--padding-3xl);
+}
+
+.container[data-platform="tablet"] .portrait {
+  width: 38%;
+  flex-basis: 38%;
+  padding: var(--padding-3xl) var(--padding-l);
+}
+
+.container[data-platform="tablet"] .portrait picture {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 390 / 520;
+}
+
+.container[data-platform="tablet"] .title {
+  font-size: var(--typography-size-h2);
+  line-height: var(--typography-height-h2);
+}
+
+.container[data-platform="tablet"] .text {
+  gap: var(--padding-l);
+}
+
+.container[data-platform="mobile"] .card {
+  width: 100%;
+  height: calc(100vw * 424.8 / 944);
+  min-height: 176px;
+}
+
+.container[data-platform="mobile"] .closedVisual {
+  height: calc(100vw * 424.8 / 944);
+  min-height: 176px;
+}
+
+/* Высота по контенту: на мобиле анимации раскрытия нет, а фиксированная
+   высота обрезала текст на узких экранах, где строки переносятся чаще. */
+.container[data-platform="mobile"] .card[data-state="open"] {
+  height: auto;
+}
+
+/* На мобиле карточка всегда статично «открытая». Отключаем все плавные
+   переходы — нечего анимировать, а transition мешает при изменении высоты
+   контента и резайзе. */
+.container[data-platform="mobile"] .card,
+.container[data-platform="mobile"] .closedVisual,
+.container[data-platform="mobile"] .copy > *,
+.container[data-platform="mobile"] .portrait {
+  transition: none;
+}
+
+.container[data-platform="mobile"] .openContent {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.container[data-platform="mobile"] .portrait {
+  width: 100%;
+  flex: 0 0 auto;
+  order: 1;
+  padding: var(--padding-m);
+}
+
+.container[data-platform="mobile"] .portrait picture {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 358 / 428;
+}
+
+.container[data-platform="mobile"] .portrait img,
+.container[data-platform="mobile"] .portrait picture {
+  border-radius: var(--corner-3xl);
+}
+
+.container[data-platform="mobile"] .copy {
+  width: 100%;
+  order: 2;
+  gap: var(--padding-m);
+  padding: var(--padding-m);
+  padding-bottom: 40px;
+}
+
+.container[data-platform="mobile"] .tags {
+  gap: var(--padding-2xs);
+}
+
+.container[data-platform="mobile"] .tags span {
+  padding: var(--padding-3xs) var(--padding-xs);
+  font-size: var(--typography-size-s2);
+  line-height: var(--typography-height-s2);
+}
+
+.container[data-platform="mobile"] .title {
+  font-size: var(--typography-size-h2);
+  line-height: var(--typography-height-h2);
+}
+
+.container[data-platform="mobile"] .text {
+  gap: var(--padding-2xl);
+  padding-block: var(--padding-2xs);
+}
+
+.container[data-platform="mobile"] .paragraphs {
+  gap: var(--padding-m);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .closedVisual,
+  .copy > *,
+  .portrait {
+    animation: none;
+    transition: none;
+  }
+}
+
+@keyframes about-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(72px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
