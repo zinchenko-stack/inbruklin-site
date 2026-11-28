@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import { useState } from "react";
 import { SegmentedControl } from "@/components/controls";
 import { Head } from "@/components/head";
@@ -65,8 +66,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Мастерство психологического консультирования",
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2023–2024",
-      logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-counselling.jpg",
+      logoSrc: asset("/education/logo-psychodemia.png"),
+      documentSrc: asset("/education/diploma-counselling.jpg"),
       documentAlt:
         "Диплом о профессиональной переподготовке по программе Мастерство психологического консультирования"
     },
@@ -76,8 +77,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Консультативная психология",
       organization: "Московский международный университет",
       year: "2025–н.в.",
-      logoSrc: "/education/logo-mmu.png",
-      documentSrc: "/education/no-diploma.png",
+      logoSrc: asset("/education/logo-mmu.png"),
+      documentSrc: asset("/education/no-diploma.png"),
       documentAlt: "Обучение продолжается, диплом пока не выдан",
       documentVariant: "no-diploma"
     },
@@ -87,8 +88,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Клиническая психология",
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2026–н.в.",
-      logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/no-diploma.png",
+      logoSrc: asset("/education/logo-psychodemia.png"),
+      documentSrc: asset("/education/no-diploma.png"),
       documentAlt: "Обучение продолжается, диплом пока не выдан",
       documentVariant: "no-diploma"
     },
@@ -99,8 +100,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       organization:
         "Санкт-Петербургский гуманитарный университет профсоюзов",
       year: "2019–2023",
-      logoSrc: "/education/logo-spbgup.png",
-      documentSrc: "/education/diploma-conflictology.jpg",
+      logoSrc: asset("/education/logo-spbgup.png"),
+      documentSrc: asset("/education/diploma-conflictology.jpg"),
       documentAlt: "Диплом бакалавра по направлению Конфликтология"
     }
   ]),
@@ -111,8 +112,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "СТ: Работа с КПТСР и тяжёлой детской травмой",
       organization: "Московский институт схема-терапии",
       year: "2026",
-      logoSrc: "/education/logo-mist.png",
-      documentSrc: "/education/certificate-cptsd.jpg",
+      logoSrc: asset("/education/logo-mist.png"),
+      documentSrc: asset("/education/certificate-cptsd.jpg"),
       documentOrientation: "portrait",
       documentAlt:
         "Сертификат ISST об участии в воркшопе по схема-терапии КПТСР и тяжёлой детской травмы"
@@ -123,8 +124,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "СТ: Работа с хронической депрессией",
       organization: "Московский институт схема-терапии",
       year: "2026",
-      logoSrc: "/education/logo-mist.png",
-      documentSrc: "/education/certificate-chronic-depression.jpg",
+      logoSrc: asset("/education/logo-mist.png"),
+      documentSrc: asset("/education/certificate-chronic-depression.jpg"),
       documentOrientation: "portrait",
       documentAlt:
         "Сертификат ISST об участии в воркшопе по схема-терапии хронической депрессии"
@@ -135,8 +136,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Схема-терапия",
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2025",
-      logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-schema.jpg",
+      logoSrc: asset("/education/logo-psychodemia.png"),
+      documentSrc: asset("/education/diploma-schema.jpg"),
       documentAlt: "Удостоверение о повышении квалификации по схема-терапии"
     },
     {
@@ -145,9 +146,9 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Рескриптинг: теория и практика",
       organization: "Practicâ",
       year: "2026",
-      logoSrc: "/education/logo-practica.png",
+      logoSrc: asset("/education/logo-practica.png"),
       logoFit: "contain",
-      documentSrc: "/education/certificate-rescripting.jpg",
+      documentSrc: asset("/education/certificate-rescripting.jpg"),
       documentAlt: "Сертификат о прохождении практического тренинга"
     },
     {
@@ -156,9 +157,9 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Преднамеренная практика в схематерапии",
       organization: "Practicâ",
       year: "2026",
-      logoSrc: "/education/logo-practica.png",
+      logoSrc: asset("/education/logo-practica.png"),
       logoFit: "contain",
-      documentSrc: "/education/certificate-deliberate-practice.jpg",
+      documentSrc: asset("/education/certificate-deliberate-practice.jpg"),
       documentAlt: "Сертификат о прохождении практического тренинга"
     },
     {
@@ -167,8 +168,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Когнитивно-поведенческая терапия",
       organization: "Онлайн-институт психологии «Психодемия»",
       year: "2024",
-      logoSrc: "/education/logo-psychodemia.png",
-      documentSrc: "/education/diploma-cbt.jpg",
+      logoSrc: asset("/education/logo-psychodemia.png"),
+      documentSrc: asset("/education/diploma-cbt.jpg"),
       documentAlt:
         "Удостоверение о повышении квалификации по когнитивно-поведенческой терапии"
     }
@@ -180,8 +181,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Психиатрия для психологов",
       organization: "Школа «Чистые когниции»",
       year: "2024",
-      logoSrc: "/education/logo-clean-cognitions.png",
-      documentSrc: "/education/certificate-psychiatry.jpg",
+      logoSrc: asset("/education/logo-clean-cognitions.png"),
+      documentSrc: asset("/education/certificate-psychiatry.jpg"),
       documentAlt: "Сертификат о прохождении курса Психиатрия для психологов"
     },
     {
@@ -190,8 +191,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Осознавая эмоции",
       organization: "Школа «Life Practic»",
       year: "2024",
-      logoSrc: "/education/logo-life-practic.png",
-      documentSrc: "/education/certificate-emotions.png",
+      logoSrc: asset("/education/logo-life-practic.png"),
+      documentSrc: asset("/education/certificate-emotions.png"),
       documentAlt: "Сертификат об участии в семинарах Осознавая эмоции"
     },
     {
@@ -200,8 +201,8 @@ const educationItems: Record<EducationTab, readonly EducationItem[]> = {
       title: "Этапы развития отношений и страхи в паре",
       organization: "Школа «Life Practic»",
       year: "2024",
-      logoSrc: "/education/logo-life-practic.png",
-      documentSrc: "/education/certificate-relationships.png",
+      logoSrc: asset("/education/logo-life-practic.png"),
+      documentSrc: asset("/education/certificate-relationships.png"),
       documentAlt:
         "Сертификат о прохождении мини-курса об этапах развития отношений"
     }

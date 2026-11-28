@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import styles from "./icons.module.css";
 
 export type LogoProps = Readonly<{
@@ -18,7 +19,7 @@ export function Logo({
       aria-hidden="true"
     >
       <img
-        src={`/brand/inbruklin-logo-${assetPlatform}.svg`}
+        src={asset(`/brand/inbruklin-logo-${assetPlatform}.svg`)}
         alt=""
       />
     </span>

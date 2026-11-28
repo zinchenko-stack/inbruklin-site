@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import { useEffect, useRef } from "react";
 import { typograf } from "@/lib/typography";
 import styles from "./about.module.css";
@@ -87,7 +88,7 @@ export function AboutCard({
       <div className={styles.closedVisual}>
         <img loading="lazy" decoding="async"
           className={styles.closedPhoto}
-          src="/about/about-closed.jpg"
+          src={asset("/about/about-closed.jpg")}
           alt="Инна Коробейникова"
         />
       </div>
@@ -97,10 +98,10 @@ export function AboutCard({
           <picture>
             <source
               media="(max-width: 743px)"
-              srcSet="/about/about-portrait-mobile.jpg"
+              srcSet={asset("/about/about-portrait-mobile.jpg")}
             />
             <img loading="lazy" decoding="async"
-              src="/about/about-portrait-desktop.jpg"
+              src={asset("/about/about-portrait-desktop.jpg")}
               alt="Инна Коробейникова"
             />
           </picture>

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { CSSProperties } from "react";
 import styles from "./icons.module.css";
 
@@ -28,74 +29,74 @@ type IconLayer = Readonly<{
 
 const layers: Record<RequestIconType, readonly IconLayer[]> = {
   anxiety: [
-    { src: "/icons/request/anxiety.svg", className: styles.anxiety }
+    { src: asset("/icons/request/anxiety.svg"), className: styles.anxiety }
   ],
   "self-criticism": [
     {
-      src: "/icons/request/self-criticism.svg",
+      src: asset("/icons/request/self-criticism.svg"),
       className: styles.selfCriticism
     }
   ],
   burnout: [
-    { src: "/icons/request/burnout.svg", className: styles.burnout }
+    { src: asset("/icons/request/burnout.svg"), className: styles.burnout }
   ],
   relationships: [
     {
-      src: "/icons/request/relationships.svg",
+      src: asset("/icons/request/relationships.svg"),
       className: styles.relationships
     }
   ],
   separation: [
     {
-      src: "/icons/request/separation-left.svg",
+      src: asset("/icons/request/separation-left.svg"),
       className: styles.separationLeft
     },
     {
-      src: "/icons/request/separation-right.svg",
+      src: asset("/icons/request/separation-right.svg"),
       className: styles.separationRight
     },
     {
-      src: "/icons/request/separation-center.svg",
+      src: asset("/icons/request/separation-center.svg"),
       className: styles.separationCenter
     }
   ],
   crisis: [
     {
-      src: "/icons/request/crisis-main.svg",
+      src: asset("/icons/request/crisis-main.svg"),
       className: styles.crisisMain
     },
     {
-      src: "/icons/request/crisis-detail-1.svg",
+      src: asset("/icons/request/crisis-detail-1.svg"),
       className: styles.crisisDetailOne
     },
     {
-      src: "/icons/request/crisis-detail-2.svg",
+      src: asset("/icons/request/crisis-detail-2.svg"),
       className: styles.crisisDetailTwo
     },
     {
-      src: "/icons/request/crisis-detail-3.svg",
+      src: asset("/icons/request/crisis-detail-3.svg"),
       className: styles.crisisDetailThree
     }
   ],
   "another specialist": [
     {
-      src: "/icons/request/another-specialist-main.svg",
+      src: asset("/icons/request/another-specialist-main.svg"),
       className: styles.anotherSpecialistMain
     },
     {
-      src: "/icons/request/another-specialist-detail.svg",
+      src: asset("/icons/request/another-specialist-detail.svg"),
       className: styles.anotherSpecialistDetail
     }
   ],
   flower: [
-    { src: "/icons/request/flower.svg", className: styles.flower }
+    { src: asset("/icons/request/flower.svg"), className: styles.flower }
   ],
   meeting: [
-    { src: "/icons/request/meeting.svg", className: styles.meeting }
+    { src: asset("/icons/request/meeting.svg"), className: styles.meeting }
   ],
   "hour-session": [
     {
-      src: "/icons/request/hour-session.svg",
+      src: asset("/icons/request/hour-session.svg"),
       className: styles.hourSession
     }
   ]

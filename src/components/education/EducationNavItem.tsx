@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import { typograf } from "@/lib/typography";
 import styles from "./education.module.css";
 
@@ -22,7 +23,7 @@ export function EducationNavItem({
       {active && (
         <img
           className={styles.activeLine}
-          src="/education/active-line.svg"
+          src={asset("/education/active-line.svg")}
           alt=""
           aria-hidden="true"
         />

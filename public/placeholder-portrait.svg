@@ -1,9 +1,0 @@
-<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="960" fill="#EFE5DC"/>
-  <circle cx="400" cy="310" r="132" fill="#D7BBA6"/>
-  <path d="M242 792C242 670.49 340.49 572 462 572H338C459.51 572 558 670.49 558 792V960H242V792Z" fill="#C98B6A"/>
-  <rect x="178" y="122" width="444" height="716" rx="222" stroke="#B86F52" stroke-width="20" stroke-dasharray="16 20"/>
-  <text x="400" y="870" text-anchor="middle" fill="#7B8B78" font-family="Arial, Helvetica, sans-serif" font-size="32" letter-spacing="6">
-    PLACEHOLDER IMAGE
-  </text>
-</svg>

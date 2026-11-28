@@ -35,6 +35,8 @@ const basePath = process.env.BASE_PATH || undefined;
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Для картинок из public/ (см. src/lib/asset.ts): Next сам префиксует только _next/.
+  env: { NEXT_PUBLIC_BASE_PATH: basePath ?? "" },
   ...(isStaticExport
     ? { output: "export" as const, trailingSlash: true, basePath, images: { unoptimized: true } }
     : {

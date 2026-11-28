@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import { typograf } from "@/lib/typography";
 import styles from "./cards.module.css";
 
@@ -26,7 +27,7 @@ export function ProblemPoint({
       {tone === "default" ? (
         <img
           className={styles.problemMarker}
-          src="/icons/details/problem-point.svg"
+          src={asset("/icons/details/problem-point.svg")}
           alt=""
           aria-hidden="true"
         />
