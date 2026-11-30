@@ -118,6 +118,18 @@ export function ProblemsSection({
 }: ProblemsSectionProps) {
   const [openCardTitle, setOpenCardTitle] = useState<string | null>(null);
 
+  const renderCard = (problem: Problem, index: number) => (
+    <Reveal key={problem.title} delay={index * REVEAL_STEP_MS}>
+      <ProblemsCard
+        title={problem.title}
+        icon={problem.icon}
+        points={problem.points}
+        open={openCardTitle === problem.title}
+        onOpenChange={(open) => setOpenCardTitle(open ? problem.title : null)}
+      />
+    </Reveal>
+  );
+
   return (
     <section
       className={`${styles.section} ${className}`.trim()}
@@ -137,19 +149,21 @@ export function ProblemsSection({
         />
 
         <div className={styles.list}>
-          {primaryProblems.map((problem, index) => (
-            <Reveal key={problem.title} delay={index * REVEAL_STEP_MS}>
-              <ProblemsCard
-                title={problem.title}
-                icon={problem.icon}
-                points={problem.points}
-                open={openCardTitle === problem.title}
-                onOpenChange={(open) =>
-                  setOpenCardTitle(open ? problem.title : null)
-                }
-              />
-            </Reveal>
-          ))}
+          {platform === "desktop" ? (
+            // Две независимые колонки: раскрытая карточка растит только свою
+            // колонку, соседняя не растягивается. Визуально порядок по рядам: 1|2, 3|4, 5|6.
+            <div className={styles.columns}>
+              {[0, 1].map((column) => (
+                <div key={column} className={styles.column}>
+                  {primaryProblems.map((problem, index) =>
+                    index % 2 === column ? renderCard(problem, index) : null
+                  )}
+                </div>
+              ))}
+            </div>
+          ) : (
+            primaryProblems.map(renderCard)
+          )}
 
           <Divider className={styles.divider} />
 

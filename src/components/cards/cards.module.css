@@ -276,7 +276,10 @@
 }
 
 .problemsTitle {
+  display: flex;
   min-width: 0;
+  min-height: var(--problems-title-min-height, auto);
+  align-items: center;
   flex: 1 1 auto;
   font-family: var(--font-body);
   font-size: var(--typography-size-s1);

@@ -70,6 +70,23 @@
   padding: var(--padding-m) 0;
 }
 
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--padding-xs);
+  align-items: start;
+}
+
+.column {
+  /* В узких колонках часть заголовков переносится на 2 строки — резервируем
+     две строки всем, чтобы свёрнутые карточки в ряду были одной высоты. */
+  --problems-title-min-height: calc(var(--typography-height-s1) * 2);
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--padding-xs);
+}
+
 .divider {
   flex: 0 0 auto;
   align-self: center;
