@@ -20,7 +20,7 @@ export function PricingSection({
   platform = "desktop",
   className = ""
 }: PricingSectionProps) {
-  const sessionPrice = "3500 ₽";
+  const sessionPrice = "4250 ₽";
   const sessionDuration = platform === "mobile" ? "1 час" : "60 мин";
 
   return (
